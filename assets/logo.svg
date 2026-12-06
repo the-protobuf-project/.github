@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 220 220" role="img">
+<title>The Protobuf Project</title>
+<rect x="22" y="106" width="96" height="44" rx="22" fill="#FCC005"/>
+<rect x="142" y="106" width="92" height="44" rx="22" fill="#4186F5"/>
+<rect x="142" y="106" width="92" height="44" rx="22" fill="#DB4236" transform="rotate(-45 96 128)"/>
+<rect x="142" y="106" width="92" height="44" rx="22" fill="#0F9C58" transform="rotate(45 96 128)"/>
+</svg>
