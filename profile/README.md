@@ -1,5 +1,5 @@
 <a href="https://the-protobuf-project.org">
-  <img src="../assets/github.svg" alt="The Protobuf Project: the schema is the network" width="100%">
+  <img src="https://raw.githubusercontent.com/the-protobuf-project/.github/main/assets/github.png" alt="The Protobuf Project: the schema is the network">
 </a>
 
 <p align="center">
